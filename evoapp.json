@@ -134,9 +134,9 @@
   },
     "com.brochurelibrary.app": {
     "name": "IDSD Landlite Robot App",
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "apkUrl": "https://github.com/engrpanda/Evo_AppStore/releases/download/apps/IDSD.Landlite.Robot.App.v1.1.0.apk",
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "apkUrl": "https://github.com/engrpanda/Evo_AppStore/releases/download/apps/IDSD.Landlite.Robot.App.v1.2.0.apk",
     "iconUrl": "https://github.com/engrpanda/Evo_AppStore/releases/download/apps/IDSD.Landlite.Robot.App.logo.png"
   }
 }
